@@ -1,0 +1,12 @@
+{
+  "project": "62-conformancedesk",
+  "className": "ConformanceDesk",
+  "file": "conformancedesk.py",
+  "create": "register_site",
+  "resolve": "verify_conformance_with_genlayer",
+  "archive": "archive_site",
+  "count": "get_site_count",
+  "get": "get_site",
+  "childA": "add_criterion",
+  "childB": "submit_remediation"
+}
