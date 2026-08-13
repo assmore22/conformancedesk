@@ -8,6 +8,7 @@ ConformanceDesk is a GenLayer Bradbury application for web accessibility remedia
 
 | Layer | Implementation |
 | --- | --- |
+| Live app | [conformance-desk.vercel.app](https://conformance-desk.vercel.app) |
 | Network | GenLayer Bradbury, chain `4221` |
 | Contract | [`0x399369ba14486c94183ceAE48429CBF2A3d87dE4`](https://explorer-bradbury.genlayer.com/address/0x399369ba14486c94183ceAE48429CBF2A3d87dE4) |
 | Reasoning | validator-local `gl.nondet.web.get` with render fallback, `gl.nondet.exec_prompt`, custom consensus |
